@@ -39,8 +39,8 @@ Press `i` to open the app in Expo Go (for SDK 58) on the simulator.
 
 ## Steps
 
-1. Tap **Open modal**. The Modal slides up and the status reads
-   `Modal visible: yes, onShow: 1`. Tap **Close modal**.
+1. Tap **Open modal**. The Modal slides up. Tap **Close modal**: the status
+   reads `Modal visible: no, onShow: 1`.
 2. Tap **Open sheet**.
 3. In the sheet, tap **Open modal**.
 4. Tap **Close sheet**, then tap **Open sheet**.
