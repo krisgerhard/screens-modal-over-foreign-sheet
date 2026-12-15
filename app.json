@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "screens-modal-over-foreign-sheet",
+    "slug": "screens-modal-over-foreign-sheet",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.modaloverforeignsheet"
+    },
+    "android": {
+      "package": "com.example.modaloverforeignsheet"
+    }
+  }
+}
